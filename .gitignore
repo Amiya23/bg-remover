@@ -44,13 +44,12 @@ next-env.d.ts
 backend/venv/
 backend/__pycache__/
 
-# Next
+# Next.js
 frontend/node_modules/
 frontend/.next/
 
-# Env
-.env
-.env.local
+# Environment
+frontend/.env.local
 
 # OS
 .DS_Store
